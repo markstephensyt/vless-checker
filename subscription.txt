@@ -1,9 +1,7 @@
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?allowInsecure=1&encryption=none&type=ws&security=tls&fp=chrome#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%40Raydikalx%20%7C%2085187E
-vless://52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a@103.238.227.211:21001?allowInsecure=1&&security=reality&pbk=EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo&sid=b6dfd5c750351c57&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF%20%7C%20HKG
-hy2://aeMYG6D9j9a9WwKELztMbmoo@107.174.40.74:443?allowInsecure=1&auth=aeMYG6D9j9a9WwKELztMbmoo&insecure=1&sni=www.microsoft.com#%F0%9F%87%BA%F0%9F%87%B8%E7%BE%8E%E5%9B%BD%20%E5%8E%9F%E7%94%9FIP%201.43MB/s%20122%20linuxdo@onimaii
-vless://a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1@vde.b.qaz.it.com:9543?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.yandexcloud.net&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#🇩🇪
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.19.9.47:2052?allowInsecure=1&encryption=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz&sni=104.19.9.47#ProxyRift%201506
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.96.6:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#CDN%20188.114.96.6
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@188.114.98.0:8080?allowInsecure=1&encryption=none&host=free.nadun.store&path=/&security=none&type=ws#CDN%20188.114.98.0
-vless://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:8443?allowInsecure=1&security=reality&sni=chatgpt.com&fp=firefox&pbk=ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw&type=grpc&serviceName=api&mode=gun&encryption=none#🇫🇮
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.67.66.177:8080?allowInsecure=1&encryption=none&host=free.nadun.store&path=/&security=none&type=ws#CDN%20172.67.66.177
+vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?allowInsecure=1&encryption=none&type=ws&path=%2Fvless%23Farah_VPN-20#VLESS-45.144.234.157
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.18.0.1:2052?allowInsecure=1&type=ws&path=/rain1226&host=eu02.123450908.xyz#4FreeIran-d7ec533036
+vless://52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a@103.238.227.211:21004?allowInsecure=1&&security=reality&pbk=EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo&sid=2f34703f16523c80&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF%20%7C%20HKG
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?allowInsecure=1&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&sid=f29a40c384d08fe7&sni=805c0et.il1.safetunn.shop#0965
+vless://59b0d30e-9b29-4fda-a35c-b2901ec32db7@45.144.234.157:14430?allowInsecure=1&encryption=none&type=ws&path=%2Fvless%23Farah_VPN-12#VLESS-45.144.234.157
+vless://ff893538-4260-4236-8a20-055e9d45c0ce@vde.b.qaz.it.com:9543?allowInsecure=1&encryption=none&type=tcp&security=reality&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sni=storage.yandexcloud.net&sid=123abcdf&flow=xtls-rprx-vision#Notorgames_0
+hy2://41edb44c8e@103.88.243.142:11592/?allowInsecure=1&insecure=1&sni=srv-17e124.21freedom.net#[RU
